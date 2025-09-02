@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>منصة تسويق - تسجيل الدخول</title>
+    <link rel="stylesheet" href="login.css">
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="login-container">
+        <div class="login-card">
+            <div class="login-header">
+                <h2>مرحباً بك</h2>
+                <p>سجل الدخول أو أنشئ حساباً جديداً</p>
+            </div>
+            
+            <div class="tabs">
+                <button class="tab-button active" id="loginTab">تسجيل الدخول</button>
+                <button class="tab-button" id="signupTab">إنشاء حساب</button>
+            </div>
+            
+            <!-- نموذج تسجيل الدخول -->
+            <form id="loginForm" class="form active">
+                <div class="input-group">
+                    <i class="fas fa-envelope"></i>
+                    <input type="email" id="loginEmail" placeholder="البريد الإلكتروني" required>
+                </div>
+                
+                <div class="input-group">
+                    <i class="fas fa-lock"></i>
+                    <input type="password" id="loginPassword" placeholder="كلمة المرور" required>
+                </div>
+                
+                <button type="submit" class="submit-btn">تسجيل الدخول</button>
+                
+                <div class="form-footer">
+                    <a href="#">نسيت كلمة المرور؟</a>
+                </div>
+            </form>
+            
+            <!-- نموذج إنشاء حساب -->
+            <form id="signupForm" class="form">
+                <div class="input-group">
+                    <i class="fas fa-user"></i>
+                    <input type="text" id="signupName" placeholder="الاسم الكامل" required>
+                </div>
+                
+                <div class="input-group">
+                    <i class="fas fa-envelope"></i>
+                    <input type="email" id="signupEmail" placeholder="البريد الإلكتروني" required>
+                </div>
+                
+                <div class="input-group">
+                    <i class="fas fa-phone"></i>
+                    <input type="tel" id="signupPhone" placeholder="رقم الهاتف" required>
+                </div>
+                
+                <div class="input-group">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <input type="text" id="signupLocation" placeholder="موقعك" required>
+                </div>
+                
+                <div class="input-group">
+                    <i class="fas fa-lock"></i>
+                    <input type="password" id="signupPassword" placeholder="كلمة المرور" required>
+                </div>
+                
+                <div class="input-group">
+                    <i class="fas fa-lock"></i>
+                    <input type="password" id="signupConfirmPassword" placeholder="تأكيد كلمة المرور" required>
+                </div>
+                
+                <button type="submit" class="submit-btn">إنشاء حساب</button>
+            </form>
+            
+            <!-- معلومات المستخدم بعد التسجيل -->
+            <div id="userInfo" class="user-info hidden">
+                <div class="user-header">
+                    <i class="fas fa-user-circle"></i>
+                    <h3 id="userName"></h3>
+                </div>
+                
+                <div class="user-details">
+                    <p><i class="fas fa-envelope"></i> <span id="userEmail"></span></p>
+                    <p><i class="fas fa-phone"></i> <span id="userPhone"></span></p>
+                    <p><i class="fas fa-map-marker-alt"></i> <span id="userLocation"></span></p>
+                </div>
+                
+                <button id="logoutBtn" class="logout-btn">تسجيل الخروج</button>
+            </div>
+        </div>
+    </div>
+
+    <script type="module" src="login.js"></script>
+</body>
+</html>
